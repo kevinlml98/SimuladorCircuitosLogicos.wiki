@@ -1,1 +1,1 @@
-# Bienvenido al Simulador de Circuitos Lógicos
+# Bienvenido al Simulador de Circuitos Lógicos (SiClo)
