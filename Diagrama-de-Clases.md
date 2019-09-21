@@ -1,0 +1,1 @@
+![Diagrama de Clases](https://github.com/kevinlml98/SimuladorCircuitosLogicos/blob/master/DiagramaDeClases.png)
